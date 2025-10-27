@@ -1,0 +1,103 @@
+{
+  "generated_at": "2025-10-27T18:01:32.720652",
+  "repo_root": ".",
+  "total_documents": 7,
+  "total_tokens_estimate": 56519,
+  "available_context": 180000,
+  "in_context": {
+    "count": 7,
+    "tokens": 56519,
+    "utilization_percent": 31.4,
+    "documents": [
+      {
+        "path": "README.md",
+        "absolute_path": "README.md",
+        "name": "README.md",
+        "size_bytes": 16166,
+        "token_estimate": 4041,
+        "priority": "CRITICAL",
+        "priority_score": 10,
+        "summary": "# \ud83d\udee1\ufe0f Claude Code Hooks Security Research ## Complete Guide to Replacing MCP Servers with Native Hooks [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Research Date](https://img.shields.io/badge/Research-Oct%202025-blue.svg)](.) **Transform Claude Code security with lightweight hooks that replace complex MCP servers and skills** --- ## \ud83c\udfaf Project Overview This repository contains comprehensive research, implementation guides, and autom...",
+        "content_hash": "967d8339d6fa1c46",
+        "last_modified": "2025-10-27T17:54:34.580766"
+      },
+      {
+        "path": "docs/SECURITY_AUTOMATION_REPORT.md",
+        "absolute_path": "docs/SECURITY_AUTOMATION_REPORT.md",
+        "name": "SECURITY_AUTOMATION_REPORT.md",
+        "size_bytes": 89771,
+        "token_estimate": 22442,
+        "priority": "CRITICAL",
+        "priority_score": 10,
+        "summary": "# \ud83d\udd10 SECURITY AUTOMATION OPPORTUNITIES REPORT ## Complete Guide: Pre/Post Hooks Integration with Security Guardian **Report Date:** October 27, 2025 **Purpose:** Comprehensive analysis for implementing Security Guardian with Claude Code hooks **Status:** Complete - Ready for new session extraction **Location:** `/data/data/com.termux/files/home/contextguard-analysis/` --- ## \ud83d\udcd1 TABLE OF CONTENTS 1. [Executive Summary & Key Findings](#part-1-executive-summary) 2. [12 Automation Opportunities Matrix...",
+        "content_hash": "59b20954ef502680",
+        "last_modified": "2025-10-27T17:56:04.156766"
+      },
+      {
+        "path": "docs/STRATEGIC_IMPLEMENTATION_ANALYSIS.md",
+        "absolute_path": "docs/STRATEGIC_IMPLEMENTATION_ANALYSIS.md",
+        "name": "STRATEGIC_IMPLEMENTATION_ANALYSIS.md",
+        "size_bytes": 53515,
+        "token_estimate": 13378,
+        "priority": "HIGH",
+        "priority_score": 5,
+        "summary": "# \ud83c\udfaf STRATEGIC IMPLEMENTATION ANALYSIS ## Security Guardian \u00d7 Claude Code Hooks Integration **Report Date:** October 27, 2025 **Analysis Type:** Deep Dive Feasibility & Implementation Strategy **Context:** Production-ready security automation for AI-assisted development --- ## \ud83d\udcca EXECUTIVE SUMMARY ### Key Finding: **HIGHLY FEASIBLE WITH IMMEDIATE HIGH-VALUE OPPORTUNITIES** Based on comprehensive research of: - Claude Code hooks system (official docs + production deployments) - MCP security best pr...",
+        "content_hash": "6cf6dfa2c160f015",
+        "last_modified": "2025-10-27T17:56:04.148766"
+      },
+      {
+        "path": "research/RESEARCH_SOURCES.md",
+        "absolute_path": "research/RESEARCH_SOURCES.md",
+        "name": "RESEARCH_SOURCES.md",
+        "size_bytes": 16298,
+        "token_estimate": 4074,
+        "priority": "MEDIUM",
+        "priority_score": 2,
+        "summary": "# \ud83d\udcda RESEARCH SOURCES ## Complete Bibliography and Citations **Research Period:** October 2025 **Total Sources:** 45+ **Categories:** Official Docs, Security Research, Industry Best Practices, Case Studies --- ## \ud83c\udf93 Official Documentation ### Claude Code **Primary:** 1. **Claude Code Hooks Guide** (Official) - URL: https://docs.claude.com/en/docs/claude-code/hooks-guide - Description: Complete hook system documentation - Key Findings: PreToolUse can block/modify, PostToolUse for side effects - Dat...",
+        "content_hash": "bb33f9a8a88d5681",
+        "last_modified": "2025-10-27T17:59:03.232766"
+      },
+      {
+        "path": "docs/HOOKS_AS_REPLACEMENTS.md",
+        "absolute_path": "docs/HOOKS_AS_REPLACEMENTS.md",
+        "name": "HOOKS_AS_REPLACEMENTS.md",
+        "size_bytes": 37447,
+        "token_estimate": 9361,
+        "priority": "LOW",
+        "priority_score": 1,
+        "summary": "# \ud83d\udd04 REPLACING MCP SERVERS & SKILLS WITH HOOKS ## Complete Implementation Guide **Date:** October 27, 2025 **Goal:** Replace MCP servers and Claude Code skills with lightweight, native hooks **Rationale:** Eliminate dependencies, reduce complexity, improve performance --- ## \ud83c\udfaf EXECUTIVE SUMMARY ### The Paradigm Shift **FROM:** Complex MCP servers (Node.js processes, stdio protocols, server management) **TO:** Simple hooks (Python/Bash scripts, JSON I/O, direct execution) **FROM:** Skills (separat...",
+        "content_hash": "c1b51a539440bd26",
+        "last_modified": "2025-10-27T17:56:04.140766"
+      },
+      {
+        "path": "docs/QUICK_START.md",
+        "absolute_path": "docs/QUICK_START.md",
+        "name": "QUICK_START.md",
+        "size_bytes": 8607,
+        "token_estimate": 2151,
+        "priority": "LOW",
+        "priority_score": 1,
+        "summary": "# \ud83d\udd10 SECURITY AUTOMATION - QUICK REFERENCE ## Essential Information for Implementation **Full Report:** `SECURITY_AUTOMATION_REPORT.md` (35,000 words) **Security Guardian Skill:** `/data/data/com.termux/files/home/contextguard-analysis/security-guardian/` --- ## \ud83c\udfaf EXECUTIVE SUMMARY (30-SECOND READ) **What:** Integrate Security Guardian detection capabilities with Claude Code hooks **Why:** Automate security enforcement, prevent 85%+ of incidents, 871% ROI **How:** 12 opportunities identified, 4 P...",
+        "content_hash": "7e3dc1fb2b8d3c30",
+        "last_modified": "2025-10-27T17:56:04.164766"
+      },
+      {
+        "path": ".context/KNOWLEDGE_BASE.md",
+        "absolute_path": ".context/KNOWLEDGE_BASE.md",
+        "name": "KNOWLEDGE_BASE.md",
+        "size_bytes": 4291,
+        "token_estimate": 1072,
+        "priority": "LOW",
+        "priority_score": 1,
+        "summary": "# \ud83d\udcda CONDENSED KNOWLEDGE BASE ## Auto-generated: 2025-10-27 18:01:14 **Purpose:** Quick reference of all research findings and documentation --- ## CRITICAL Priority Documents (2 files) ### README.md **Path:** `README.md` **Size:** 4,041 tokens **Summary:** # \ud83d\udee1\ufe0f Claude Code Hooks Security Research ## Complete Guide to Replacing MCP Servers with Native Hooks [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Research Date](https://img.shi...",
+        "content_hash": "f2d3f742295ff2a4",
+        "last_modified": "2025-10-27T18:01:14.516766"
+      }
+    ]
+  },
+  "out_of_context": {
+    "count": 0,
+    "tokens": 0,
+    "documents": []
+  }
+}
